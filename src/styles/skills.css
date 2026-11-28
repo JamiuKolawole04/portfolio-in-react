@@ -36,6 +36,36 @@
     font-size: .8rem;
 }
 
+.tools__group {
+    margin-bottom: 20px;
+}
+
+.tools__group:last-child {
+    margin-bottom: 0;
+}
+
+.tools__group h6 {
+    color: var(--col-puple-one);
+    font-size: .8rem;
+    font-family: var(--font-Rubik);
+    margin-bottom: 10px;
+}
+
+.tools__list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.tool__item {
+    background: var(--lightBlue);
+    color: var(--white);
+    font-size: .75rem;
+    font-family: var(--font-Rubik);
+    padding: 4px 12px;
+    border-radius: 12px;
+}
+
 
 @media only screen and (max-width: 992px) {
     .skill__title h6 {
