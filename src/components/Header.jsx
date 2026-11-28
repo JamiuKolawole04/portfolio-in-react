@@ -59,7 +59,7 @@ export const Header = () => {
       <Container>
         <div className="navigation d-flex align-items-center justify-content-between">
           <div className="logo">
-            <h5>Jay</h5>
+            <h5>Jamiu Kolawole</h5>
           </div>
 
           <div className="nav__menu" ref={menuRef} onClick={menuToggle}>
