@@ -209,6 +209,16 @@
   border: 1px solid rgba(193, 206, 255, 0.9);
 }
 
+.project__type.fullstack {
+  background: linear-gradient(
+    135deg,
+    rgba(120, 101, 255, 0.85),
+    rgba(193, 206, 255, 0.85)
+  );
+  color: var(--white);
+  border: 1px solid rgba(120, 101, 255, 0.9);
+}
+
 .portfolio__card:hover .project__type {
   opacity: 1;
   transform: translateY(-2px);

@@ -6,7 +6,6 @@ import img01 from "../asset/images/car-rental.png";
 import img02 from "../asset/images/powerful-python.png";
 import img03 from "../asset/images/vawulens_img.png";
 import img04 from "../asset/images/finer_Point.png";
-// import img05 from "../asset/images/the-hub.png";
 import img06 from "../asset/images/project_1.png";
 import img07 from "../asset/images/project_2.png";
 import img08 from "../asset/images/minimalist.png";
@@ -15,11 +14,30 @@ import img10 from "../asset/images/tradeflow-africa.png";
 import img11 from "../asset/images/thunderpick.png";
 import img12 from "../asset/images/tryndx.png";
 import img13 from "../asset/images/firstchoice-property.png";
+import img14 from "../asset/images/eshop.png";
 
 export const Portfolio = () => {
   const [activeFilter, setActiveFilter] = useState("all");
 
   const portfolioData = [
+    {
+      imgUrl: img14,
+      title: "Eshop Store - Multi-Vendor E-Commerce Platform",
+      description:
+        "A multi-vendor e-commerce platform built on a microservices architecture. Next.js storefronts for buyers, sellers, and admins communicate with dedicated auth, product, user, order, and admin services through Kafka event streaming.",
+      technologies: [
+        "Next.js",
+        "TypeScript",
+        "Nx",
+        "Node.js",
+        "Kafka",
+        "PostgreSQL",
+        "Prisma",
+        "Tailwind CSS",
+      ],
+      url: "https://www.eshopstore.com.ng",
+      type: "fullstack",
+    },
     {
       imgUrl: img11,
       title: "Thunderpick - Crypto Esports Betting & Casino Platform",
@@ -149,19 +167,6 @@ export const Portfolio = () => {
       url: "https://www.learnthefinerpoints.com/",
       type: "frontend",
     },
-    // {
-    //   imgUrl: img05,
-    //   title: "The hub",
-    //   description:
-    //     "A centralized platform serving as a digital hub for various services and resources, built with modern web technologies.",
-    //   technologies: [
-    //     "Web Platform",
-    //     "Full Stack Development",
-    //     "User Management",
-    //   ],
-    //   url: "https://thehub.io/",
-    //   type: "frontend",
-    // },
   ];
 
   const filteredProjects =
@@ -173,6 +178,7 @@ export const Portfolio = () => {
     { key: "all", label: "All Projects" },
     { key: "frontend", label: "Frontend" },
     { key: "backend", label: "Backend" },
+    { key: "fullstack", label: "Fullstack" },
   ];
 
   return (
@@ -203,7 +209,7 @@ export const Portfolio = () => {
             <Col lg="4" md="6" sm="6" key={`${item.type}-${index}`}>
               <div className="portfolio__card">
                 <div className="portfolio__img">
-                  <img src={item.imgUrl} alt="" className="w-100" />
+                  <img src={item.imgUrl} alt={item.title} className="w-100" />
                   {/* Project type badge */}
                   <span className={`project__type ${item.type}`}>
                     {item.type.charAt(0).toUpperCase() + item.type.slice(1)}
