@@ -52,8 +52,8 @@
 }
 
 .tools__list {
-    display: flex;
-    flex-wrap: wrap;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(110px, 1fr));
     gap: 8px;
 }
 
@@ -62,8 +62,16 @@
     color: var(--white);
     font-size: .75rem;
     font-family: var(--font-Rubik);
-    padding: 4px 12px;
-    border-radius: 12px;
+    padding: 8px 10px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.tool__item i {
+    color: var(--col-puple-one);
+    font-size: 1.1rem;
 }
 
 

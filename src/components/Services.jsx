@@ -18,15 +18,9 @@ export const Services = () => {
       desc: "Develop the server-side functional logic, definition and maintenance of the central database with security, optimization, scalability and performance in mind.",
     },
     {
-      icon: "ri-server-line",
-      title: "Backend systems",
-      desc: "APIs, queues, and payment workflows that handle retries and keep records consistent.",
-      technologies: ["Node.js", "PostgreSQL", "Redis"],
-    },
-    {
       icon: "ri-cloud-line",
       title: "Linux & infrastructure",
-      desc: "Linux environments, reverse proxies, and deployment workflows for production services.",
+      desc: "Setting up and maintaining Linux servers, reverse proxies, and deployment pipelines that keep production services running smoothly.",
       technologies: ["Linux", "Docker", "Nginx"],
     },
     // {

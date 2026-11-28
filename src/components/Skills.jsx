@@ -1,3 +1,26 @@
+const toolIcons = {
+  "Node.js": "ri-nodejs-line",
+  NestJS: "ri-nestjs-line",
+  Express: "ri-express-line",
+  Prisma: "ri-triangle-line",
+  PostgreSQL: "ri-database-2-line",
+  MongoDB: "ri-leaf-line",
+  Redis: "ri-stack-line",
+  BullMQ: "ri-list-check-2",
+  TypeScript: "ri-typescript-line",
+  React: "ri-reactjs-line",
+  "Next.js": "ri-nextjs-line",
+  Redux: "ri-redux-line",
+  "Tailwind CSS": "ri-wind-line",
+  Linux: "ri-ubuntu-line",
+  Docker: "ri-docker-line",
+  Nginx: "ri-server-line",
+  PM2: "ri-node-tree",
+  AWS: "ri-cloud-line",
+  Git: "ri-git-merge-line",
+  GitHub: "ri-github-line",
+};
+
 export const Skills = () => {
   const backendTools = [
     "Node.js",
@@ -34,9 +57,10 @@ export const Skills = () => {
         <h6>{title}</h6>
         <div className="tools__list">
           {tools.map((tool) => (
-            <span key={tool} className="tool__item">
-              {tool}
-            </span>
+            <div key={tool} className="tool__item">
+              <i className={toolIcons[tool] || "ri-code-line"}></i>
+              <span>{tool}</span>
+            </div>
           ))}
         </div>
       </div>
