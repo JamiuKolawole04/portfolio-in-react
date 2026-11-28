@@ -62,9 +62,6 @@ export const Skills = () => {
   ];
 
   const infraTools = [
-    "Linux",
-    "Docker",
-    "Nginx",
     "PM2",
     "Git",
     "GitHub",

@@ -19,9 +19,8 @@ export const Services = () => {
     },
     {
       icon: "ri-cloud-line",
-      title: "Linux & infrastructure",
-      desc: "Setting up and maintaining Linux servers, reverse proxies, and deployment pipelines that keep production services running smoothly.",
-      technologies: ["Linux", "Docker", "Nginx"],
+      title: "Infrastructure",
+      desc: "I design and manage robust cloud infrastructure, including server setup, deployment automation, and system monitoring to ensure high availability and scalability for web applications.",
     },
     // {
     //     icon: "ri-qr-code-line",
