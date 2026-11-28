@@ -1,24 +1,44 @@
+import {
+  siNodedotjs,
+  siNestjs,
+  siExpress,
+  siPrisma,
+  siPostgresql,
+  siMongodb,
+  siRedis,
+  siTypescript,
+  siReact,
+  siNextdotjs,
+  siRedux,
+  siTailwindcss,
+  siLinux,
+  siDocker,
+  siNginx,
+  siPm2,
+  siGit,
+  siGithub,
+} from "simple-icons";
+
 const toolIcons = {
-  "Node.js": "ri-nodejs-line",
-  NestJS: "ri-nestjs-line",
-  Express: "ri-express-line",
-  Prisma: "ri-triangle-line",
-  PostgreSQL: "ri-database-2-line",
-  MongoDB: "ri-leaf-line",
-  Redis: "ri-stack-line",
-  BullMQ: "ri-list-check-2",
-  TypeScript: "ri-typescript-line",
-  React: "ri-reactjs-line",
-  "Next.js": "ri-nextjs-line",
-  Redux: "ri-redux-line",
-  "Tailwind CSS": "ri-wind-line",
-  Linux: "ri-ubuntu-line",
-  Docker: "ri-docker-line",
-  Nginx: "ri-server-line",
-  PM2: "ri-node-tree",
-  AWS: "ri-cloud-line",
-  Git: "ri-git-merge-line",
-  GitHub: "ri-github-line",
+  "Node.js": siNodedotjs,
+  NestJS: siNestjs,
+  Express: siExpress,
+  Prisma: siPrisma,
+  PostgreSQL: siPostgresql,
+  MongoDB: siMongodb,
+  Redis: siRedis,
+  BullMQ: siNodedotjs,
+  TypeScript: siTypescript,
+  React: siReact,
+  "Next.js": siNextdotjs,
+  Redux: siRedux,
+  "Tailwind CSS": siTailwindcss,
+  Linux: siLinux,
+  Docker: siDocker,
+  Nginx: siNginx,
+  PM2: siPm2,
+  Git: siGit,
+  GitHub: siGithub,
 };
 
 export const Skills = () => {
@@ -46,7 +66,6 @@ export const Skills = () => {
     "Docker",
     "Nginx",
     "PM2",
-    "AWS",
     "Git",
     "GitHub",
   ];
@@ -56,12 +75,28 @@ export const Skills = () => {
       <div className="tools__group">
         <h6>{title}</h6>
         <div className="tools__list">
-          {tools.map((tool) => (
-            <div key={tool} className="tool__item">
-              <i className={toolIcons[tool] || "ri-code-line"}></i>
-              <span>{tool}</span>
-            </div>
-          ))}
+          {tools.map((tool) => {
+            const icon = toolIcons[tool];
+            return (
+              <div key={tool} className="tool__item">
+                {icon ? (
+                  <svg
+                    role="img"
+                    viewBox="0 0 24 24"
+                    width="20"
+                    height="20"
+                    fill={`#${icon.hex}`}
+                    aria-hidden="true"
+                  >
+                    <path d={icon.path} />
+                  </svg>
+                ) : (
+                  <i className="ri-code-line"></i>
+                )}
+                <span>{tool}</span>
+              </div>
+            );
+          })}
         </div>
       </div>
     );

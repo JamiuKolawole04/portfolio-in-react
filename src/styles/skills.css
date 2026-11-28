@@ -69,9 +69,8 @@
     gap: 8px;
 }
 
-.tool__item i {
-    color: var(--col-puple-one);
-    font-size: 1.1rem;
+.tool__item svg {
+    flex-shrink: 0;
 }
 
 
