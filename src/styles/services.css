@@ -34,6 +34,23 @@
     transform: translateY(-8px);
 }
 
+.service__tech {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 12px;
+}
+
+.service__tech span {
+    background: var(--lightBlue);
+    color: var(--white);
+    font-size: .75rem;
+    font-family: var(--font-Rubik);
+    padding: 4px 12px;
+    border-radius: 12px;
+    border: 1px solid var(--col-puple-one);
+}
+
 @media only screen and (max-width: 992px) {
     .single__service h2 {
         font-size: 1.3rem;

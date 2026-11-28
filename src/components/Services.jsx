@@ -17,6 +17,18 @@ export const Services = () => {
       title: "Back End Web Development",
       desc: "Develop the server-side functional logic, definition and maintenance of the central database with security, optimization, scalability and performance in mind.",
     },
+    {
+      icon: "ri-server-line",
+      title: "Backend systems",
+      desc: "APIs, queues, and payment workflows that handle retries and keep records consistent.",
+      technologies: ["Node.js", "PostgreSQL", "Redis"],
+    },
+    {
+      icon: "ri-cloud-line",
+      title: "Linux & infrastructure",
+      desc: "Linux environments, reverse proxies, and deployment workflows for production services.",
+      technologies: ["Linux", "Docker", "Nginx"],
+    },
     // {
     //     icon: "ri-qr-code-line",
     //     title: "Web Design",
@@ -61,6 +73,14 @@ export const Services = () => {
 
                 <h2>{item.title}</h2>
                 <p>{item.desc}</p>
+
+                {item.technologies && (
+                  <div className="service__tech">
+                    {item.technologies.map((tech) => (
+                      <span key={tech}>{tech}</span>
+                    ))}
+                  </div>
+                )}
               </div>
             </Col>
           ))}
